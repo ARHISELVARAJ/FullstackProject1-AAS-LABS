@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGS LABS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="">
+    <style>
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        .hero h2{
+            font-size:3rem;
+            color:var(--primary);
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:800px;
+            margin:auto;
+            color:var(--text-secondary);
+            line-height:1.8;
+        }
+
+        .projects{
+            width:90%;
+            max-width:1400px;
+            margin:auto;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+            gap:30px;
+            padding-bottom:80px;
+        }
+
+        .project-card{
+            background:var(--card-dark);
+            border-radius:15px;
+            overflow:hidden;
+            transition:0.3s;
+            border:1px solid rgba(255,255,255,0.08);
+        }
+
+        .project-card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 0 25px rgba(56,189,248,0.25);
+        }
+
+        .project-content{
+            padding:25px;
+        }
+
+        .project-content h3{
+            margin-bottom:10px;
+            color:var(--primary);
+        }
+
+        .project-content p{
+            color:var(--text-secondary);
+            line-height:1.7;
+            margin-bottom:20px;
+        }
+
+        .tech-stack{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-bottom:20px;
+        }
+
+        .tech{
+            background:rgba(56,189,248,0.15);
+            color:var(--primary);
+            padding:8px 14px;
+            border-radius:30px;
+            font-size:0.9rem;
+        }
+
+        .project-buttons{
+            display:flex;
+            gap:10px;
+        }
+
+        .btn{
+            flex:1;
+            text-align:center;
+            text-decoration:none;
+            padding:10px;
+            border-radius:8px;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .github{
+            background:transparent;
+            border:1px solid var(--primary);
+            color:var(--primary);
+        }
+
+        .demo{
+            background:var(--primary);
+            color:var(--bg-dark);
+        }
+
+        .github:hover,
+        .demo:hover{
+            transform:translateY(-2px);
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            border-top:1px solid rgba(255,255,255,0.08);
+            color:var(--text-secondary);
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AGS LABS</h1>
+
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Our Projects</h2>
+
+        <p>
+            Crafting digital solutions across education,
+            event management, AI-powered analytics,
+            and modern web experiences.
+        </p>
+    </section>
+
+    <section class="projects">
+        <div class="project-card">
+            <div class="project-content">
+
+                <h3>Nethaji Tuition Centre LMS</h3>
+
+                <p>
+                    A complete Learning Management System featuring
+                    role-based access control, attendance tracking,
+                    assignment submissions, automated notifications,
+                    and dashboard analytics.
+                </p>
+
+                <div class="tech-stack">
+                    <span class="tech">Node.js</span>
+                    <span class="tech">MongoDB</span>
+                    <span class="tech">Express</span>
+                    <span class="tech">JavaScript</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="btn github">GitHub</a>
+                    <a href="#" class="btn demo">Live Demo</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card">
+
+
+            <div class="project-content">
+
+                <h3>Event Booking System</h3>
+
+                <p>
+                    Event management and ticketing platform with
+                    secure authentication, OTP verification,
+                    analytics dashboards, notifications,
+                    reward points, and leaderboards.
+                </p>
+
+                <div class="tech-stack">
+                    <span class="tech">Java</span>
+                    <span class="tech">MongoDB</span>
+                    <span class="tech">Swing</span>
+                    <span class="tech">JFreeChart</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="btn github">GitHub</a>
+                    <a href="#" class="btn demo">Live Demo</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card">
+
+            <div class="project-content">
+
+                <h3>English Assessment Score Normalization</h3>
+
+                <p>
+                    AI-powered educational analytics platform
+                    that standardizes assessment scores using
+                    machine learning and provides performance
+                    insights for educators.
+                </p>
+
+                <div class="tech-stack">
+                    <span class="tech">Node.js</span>
+                    <span class="tech">Express</span>
+                    <span class="tech">Machine Learning</span>
+                    <span class="tech">DeBERTa</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="btn github">GitHub</a>
+                    <a href="#" class="btn demo">Live Demo</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="project-card">
+
+            <div class="project-content">
+
+                <h3>React Portfolio Website</h3>
+
+                <p>
+                    A modern personal portfolio website built
+                    using React to showcase projects, skills,
+                    achievements, certifications, and contact
+                    information through a responsive interface.
+                </p>
+
+                <div class="tech-stack">
+                    <span class="tech">React</span>
+                    <span class="tech">JavaScript</span>
+                    <span class="tech">CSS</span>
+                    <span class="tech">Responsive UI</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="btn github">GitHub</a>
+                    <a href="#" class="btn demo">Live Demo</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card">
+
+            <div class="project-content">
+
+                <h3>AGS Labs Website</h3>
+
+                <p>
+                    Corporate website designed to showcase
+                    services, portfolio, company information,
+                    and client communication through a modern
+                    responsive user experience.
+                </p>
+
+                <div class="tech-stack">
+                    <span class="tech">HTML5</span>
+                    <span class="tech">CSS3</span>
+                    <span class="tech">JavaScript</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="#" class="btn github">GitHub</a>
+                    <a href="#" class="btn demo">Live Demo</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h1>AGS LABS</h1>
+        <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

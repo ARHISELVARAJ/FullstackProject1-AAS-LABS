@@ -1,0 +1,17 @@
+{
+  "name": "fullstack_project_1",
+  "version": "1.0.0",
+  "description": "This is a responsive, modern HTML/CSS/JS web portfolio for AGS Labs. It includes information about services, an about page, experience, and contact forms.",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1"
+  }
+}

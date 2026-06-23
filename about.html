@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description"
+      content="AGS Labs provides modern web development, responsive websites, and digital solutions for businesses and startups.">
+    <title>AGS LABS-About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        #about h2{
+            text-align: center;
+            margin: 25px;
+        }
+
+        .about-container{
+            display:grid;
+            grid-template-columns: repeat(2,1fr);
+            gap:30px;
+            margin: 30px;
+        }
+
+        .about-card{
+            background-color:#1E293B;
+            padding:20px;
+            border:1px solid white;
+            border-radius:15px;
+            overflow:auto;
+            transition:0.3s;
+        }
+
+        .about-card:hover{
+            background-color:#0F172A;
+            transform:scale(0.99);
+        }
+
+        @media(max-width:768px){
+            .about-container{
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .footer-nav{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                margin-top: 20px;
+            }
+
+            .left-image{
+                float:none;
+                display:block;
+                margin:0 auto 15px;
+                width:200px;
+            }
+        }
+
+        footer{
+            text-align: center;
+            border-top: 3px solid;
+        }
+
+        .footer-nav{
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .footer-nav a{
+            text-decoration: none;
+            color: var(--text-light);
+            background-color: var(--card-dark);
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        .footer-nav a:hover{
+            background-color: var(--primary);
+            color: var(--bg-dark);
+            transform: translateY(-3px);
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+        }
+
+        .left-image {
+            float: left;
+            margin-right: 15px;
+            margin-bottom: 10px;
+            width: 200px;
+        }
+
+        .about-card p{
+            margin:0;
+            line-height:1.8;
+            word-spacing:3px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AGS LABS</h1>
+
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about-container">
+
+            <div class="about-card">
+                <img src="assets/About_img1.png" class="left-image">
+                <p>
+                        At AGS Labs, we transform ideas into powerful digital experiences.
+                        Our mission is to help businesses, startups, and individuals establish
+                        a strong online presence through modern, responsive, and user-friendly
+                        web solutions.
+                    </p>
+            </div>
+
+            <div class="about-card">
+                <img src="assets/About_img2.png" class="left-image">
+                <p>
+                        We specialize in designing and developing websites that are visually
+                        appealing, performance-driven, and accessible across all devices.
+                        From business websites and portfolio platforms to custom web
+                        applications, we focus on delivering solutions that combine creativity,
+                        technology, and functionality.
+                    </p>
+            </div>
+
+            <div class="about-card">
+                <img src="assets/About_img3.png" class="left-image">
+                <p>
+                        At AGS Labs, we believe that every brand deserves a digital identity
+                        that stands out. Our commitment to quality, innovation, and attention
+                        to detail enables us to build products that not only look great but
+                        also provide exceptional user experiences.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <img src="assets/About_img4.png" class="left-image">
+                <p>
+                        Our approach is centered around understanding client goals and turning
+                        them into practical digital solutions. By combining modern design
+                        principles, responsive development techniques, and industry best
+                        practices, we create websites that help businesses build credibility,
+                        connect with their audience, and achieve sustainable growth in the
+                        digital landscape.
+                    </p>
+            </div>
+
+        </div>
+        
+    </section>
+    <footer>
+        <h1>AGS LABS</h1>
+        <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

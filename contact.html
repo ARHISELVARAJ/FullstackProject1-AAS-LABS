@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGS LABS-Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-container{
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+
+        .contact-header{
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .contact-header h2{
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-header p{
+            color: var(--text-secondary);
+        }
+
+        .contact-form{
+            background: var(--card-dark);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        .input-group{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+
+        .input-group label{
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea{
+            padding: 12px;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            background: #0F172A;
+            color: white;
+            font-size: 1rem;
+        }
+
+        .input-group input:focus,
+        .input-group select:focus,
+        .input-group textarea:focus{
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 10px rgba(56,189,248,0.4);
+        }
+
+        .submit-btn{
+            width: 100%;
+            padding: 14px;
+            background: var(--primary);
+            color: var(--bg-dark);
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover{
+            transform: translateY(-2px);
+            box-shadow: 0 0 15px rgba(56,189,248,0.5);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AGS LABS</h1>
+
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="experience.html">Experience</a>
+            <a href="about.html">About Us</a>
+        </nav>
+    </header>
+    <main class="contact-container">
+
+        <section class="contact-header">
+            <h2>Get In Touch</h2>
+            <p>
+                Have a project in mind? We'd love to hear from you.
+                Let's build something amazing together.
+            </p>
+        </section>
+
+        <form class="contact-form">
+
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+            </div>
+
+            <div class="input-group">
+                <label for="service">Service Required</label>
+                <select id="service">
+                    <option>Website Development</option>
+                    <option>UI/UX Design</option>
+                    <option>E-Commerce Website</option>
+                    <option>Portfolio Website</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Tell us about your project..."
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </main>
+    <footer>
+        <h1>AGS LABS</h1>
+        <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="experience.html">Experience</a>
+            <a href="about.html">About</a>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
